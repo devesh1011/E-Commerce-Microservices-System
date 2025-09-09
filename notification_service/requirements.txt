@@ -1,0 +1,9 @@
+celery
+redis
+fastapi
+uvicorn
+pydantic
+python-multipart
+email-validator
+sendgrid
+python-dotenv
